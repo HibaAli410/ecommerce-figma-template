@@ -3,20 +3,17 @@
     padding: 0;
     box-sizing: border-box;
 }
-
-.header {
+.header{
     display: grid;
     grid-template-columns: 20% 50% 30%;
     padding: 2%;
-    align-items: center;
+    align-items:center;
 }
-
 .search-div {
     display: grid;
     grid-template-columns: 80% 10% 10%;
 
 }
-
 .search-bar {
     border-radius: 6px;
     border: 3px solid black;
@@ -25,8 +22,10 @@
     text-align: center;
 }
 
-.title {
+.logo-title{
     text-align: center;
+    font-size: 24px;
+    font-weight: bold;
 }
 
 .active {
@@ -39,20 +38,32 @@
     text-align: center;
     justify-content: space-evenly;
 }
-
-
-
 .side-bar {
     display: grid;
     grid-template-columns: 30% 70%;
     color: black;
-    position: relative;
+   }
+   #menu-list{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 8%;
+   
+    
+   }
+   .link{
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 8px;
+   }
+.link-div a{
+    text-decoration: none;
+    color: black;
 }
 
-.link {
-    display: block;
-    text-align: center;
-}
 
 .side-gallery {
     border-left: 1px solid grey;
@@ -61,78 +72,74 @@
 .side-gallery img {
     border-radius: 12px;
 }
-
-.menu-responsive {
-    display: hidden;
+.add-to-cart-container {
+    width: 80%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin-top: 6%;
+    justify-self: unset;
+    margin-left: 7%;
+    /* margin-top: 10%; */ 
 }
+.left-right-arrow-container span {
+    padding: 3px;
+    border-radius: 98%;
+    background-color: #e8e5e5;
 
-.menu-content {
-    display: hidden;
+}
+.section{
+    display: grid;
+    grid-template-columns: 50% 30% 20%;
+    gap: 2%;
+    margin-top: 4%;
+    margin-bottom: 4%;
+}
+.section-image img{
+    width: 605px;
+    height: 481px;
 }
 
 @media only screen and (max-width: 600px) {
     .header {
         display: flex;
-        /* flex-direction: column; stacks items vertically */
+        flex-direction: column; /* stacks items vertically */
         flex-shrink: auto;
         width: 100%;
-        align-items: flex-start;
-        /* aligns items to the start of the container */
+         align-items: flex-start; /* aligns items to the start of the container */
         padding: 5%;
     }
-
     .link-div {
-        display: none;
-        /* flex-shrink: auto;
         width: 100%;
         justify-content: space-between;
-        margin-top: 10px; */
-    }
-
-    .menu-responsive {
-        display: block;
-        width: 30px;
-        height: 30px;
-        background-color: aliceblue;
-        cursor: pointer;
-    }
-
-    /* The content (hidden by default) */
-    .menu-content {
-        display: none;
-        background-color: lightgray;
-        padding: 10px;
-    }
-
-    /* When user hovers over the button, show content */
-    .menu-responsive:hover+.menu-content {
-        display: block;
-    }
-
-    /* Optional hover effect */
-    .menu-responsive:hover {
-        background-color: grey;
-        width: 100%;
-    }
-
-    .search-div {
-        /* width: 100%; */
-        font-size: auto;
-        flex-shrink: auto;
-        /* grid-template-columns: 80% 10% 10%; */
         margin-top: 10px;
     }
-
-    .title {
-        flex-shrink: auto;
-        font-size: auto;
-    }
-
-    .search-bar {
-        border-radius: 6px;
-        border: 3px solid black;
-        color: black;
+    .search-div {
         width: 100%;
-        text-align: center;
+        flex-shrink: auto;
+        grid-template-columns: 80% 10% 10%;
+        margin-top: 10px;
     }
-}
+    .search-bar {
+    border-radius: 6px;
+    border: 3px solid black;
+    color: black;
+    width: 100%;
+    text-align: center;
+} 
+ #menu-list{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 8%;
+   
+    
+   }
+   .link{
+    text-decoration: none;
+    color: black;
+    font-size: 8px;
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 4px;
+   }
+ } 

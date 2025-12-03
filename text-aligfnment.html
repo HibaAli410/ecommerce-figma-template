@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <title>Text Alignment Example</title>
+        <style>
+            .left-aligned {
+                text-align: left;
+            }
+
+            .center-aligned {
+                text-align: center;
+            }
+
+            .right-aligned {
+                /* text-align: right; */
+                vertical-align: baseline;
+            }
+              p.left-aligned {
+                /* text-align: left; */
+                
+            }
+
+            p.center-aligned {
+                text-align: center;
+            }
+
+            p.right-aligned {
+                text-align: right;
+            }
+            .vertically-align-div{
+                width: 90%;
+                /* height: 500px; */
+                border: 1px solid black;
+                background-color: lightgray;
+                margin-top: 1%;
+            }
+            .vertically-align-div p span{
+                background-color: violet;
+                border: 1px solid blue;
+                height: 100px;
+             
+            }
+            .two{
+                vertical-align: super;
+                
+            }
+            .one{
+                vertical-align: text-top;
+                font-size: xx-small;
+            }
+            .two{
+                vertical-align: top;
+                font-size: x-small;
+            }
+                .three{
+                vertical-align: middle;
+                font-size: small;
+            }
+            .four{
+                vertical-align: baseline;
+                font-size: medium;
+            }
+            .five{
+                vertical-align: bottom;
+                font-size: large;
+            }
+            .six{
+                vertical-align: text-bottom;
+                font-size: x-large;
+            }   
+            .seven{
+                vertical-align: sub;
+                font-size: xx-large;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- /
+          <div style="border: 6px solid green;">
+        <p class="left-aligned">This text is left aligned.</p>
+        <p class="center-aligned">This text is center aligned.</p>
+        <p class="right-aligned">This text is right aligned.</p>
+        </div> -->
+        <div class="vertically-align-div">
+            <p style="font-size: large;">
+                This is a paragraph of font size, vertical-align property demonstration:
+            <span class="One">One</span>
+            <span class="two">Two</span>
+            <span class="three">Three</span>
+            <span class="four">Four</span>
+            <span class="five">Five</span>
+            <span class="six">Six</span>
+            <span class="seven">Seven</span>
+            <span class="eight">Eight</span>
+            <span class="nine">Nine</span>
+            </p>
+
+            <p style="font-size: 100px;">this is em unit <span style="font-size: 4em;" >1em</span></p>
+
+            <parent>
+                <children>
+                    This is custom tags demonstration.
+                </children>
+                <children>
+                    This is custom tags demonstration.
+                </children>
+            </parent>
+        </div>
+        </body>
+   
+</html>
